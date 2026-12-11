@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-labelledby="title desc">
+  <title id="title">Kerala Kalamandalam</title>
+  <desc id="desc">Original Kerala-inspired Kathakali emblem with the Kerala Kalamandalam name and performing arts tagline.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E0C47F"/><stop offset=".52" stop-color="#C5A15A"/><stop offset="1" stop-color="#9C7437"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B6547"/><stop offset="1" stop-color="#183B2C"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8 8)" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="82" cy="82" r="77" fill="#25231F" stroke-width="2.4"/>
+    <circle cx="82" cy="82" r="70" fill="none" stroke-width="1.2"/>
+    <circle cx="82" cy="82" r="62" fill="#F2E8D5" stroke-width="1.3"/>
+    <path d="M82 16v9M82 139v9M16 82h9M139 82h9M35 35l7 7M122 122l7 7M129 35l-7 7M42 122l-7 7" fill="none" stroke-width="2"/>
+    <path d="M82 24 91 36 82 44 73 36Z" fill="url(#gold)" stroke-width="1.2"/>
+    <path d="M82 120 91 128 82 140 73 128Z" fill="url(#gold)" stroke-width="1.2"/>
+    <path d="M24 82 36 73 44 82 36 91Z" fill="url(#gold)" stroke-width="1.2"/>
+    <path d="M120 82 128 73 140 82 128 91Z" fill="url(#gold)" stroke-width="1.2"/>
+    <g fill="#C5A15A" stroke="none">
+      <circle cx="48" cy="31" r="2.2"/><circle cx="116" cy="31" r="2.2"/>
+      <circle cx="48" cy="133" r="2.2"/><circle cx="116" cy="133" r="2.2"/>
+    </g>
+    <g stroke-width="1.35">
+      <path d="M51 50Q82 27 113 50L108 61Q82 46 56 61Z" fill="#183B2C"/>
+      <path d="M58 48 62 35 69 45 76 29 82 43 88 29 95 45 102 35 106 49" fill="none"/>
+      <path d="M82 41 87 51 82 56 77 51Z" fill="url(#gold)"/>
+      <path d="M46 66Q50 53 61 55L67 63 62 70Q53 68 48 75Z" fill="#C5A15A"/>
+      <path d="M118 66Q114 53 103 55L97 63 102 70Q111 68 116 75Z" fill="#C5A15A"/>
+    </g>
+    <path d="M82 48C65 48 53 62 53 82c0 20 12 37 29 45 17-8 29-25 29-45 0-20-12-34-29-34Z" fill="url(#face)" stroke-width="2"/>
+    <path d="M58 74Q68 65 78 74Q68 82 58 74Zm48 0Q92 65 86 74q10 8 20 0Z" fill="#F2E8D5" stroke-width="1.1"/>
+    <ellipse cx="68" cy="74" rx="2.4" ry="3.1" fill="#25231F" stroke="none"/>
+    <ellipse cx="96" cy="74" rx="2.4" ry="3.1" fill="#25231F" stroke="none"/>
+    <path d="M54 68Q67 57 79 69M84 69Q97 57 110 68" fill="none" stroke="#25231F" stroke-width="3.2"/>
+    <path d="M82 74 77 91 82 95 87 91Z" fill="#E2BC6B" stroke-width="1"/>
+    <path d="M66 102Q82 93 98 102L94 111Q82 116 70 111Z" fill="#C5A15A" stroke-width="1.2"/>
+    <path d="M73 104Q82 101 91 104" fill="none" stroke="#8D3D2E" stroke-width="2"/>
+    <path d="M57 91Q62 100 69 101M107 91Q102 100 95 101" fill="none" stroke="#F2E8D5" stroke-width="2.4"/>
+    <path d="M59 115Q82 128 105 115" fill="none" stroke="#F2E8D5" stroke-width="2.4"/>
+    <path d="M64 119Q82 131 100 119" fill="none" stroke="#C5A15A" stroke-width="1.5"/>
+    <circle cx="82" cy="62" r="3.3" fill="#B74B37" stroke="#F2E8D5" stroke-width="1"/>
+  </g>
+  <g fill="#F2E8D5">
+    <text x="184" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="27" letter-spacing="4.2">KERALA</text>
+    <text x="182" y="111" font-family="Georgia, 'Times New Roman', serif" font-size="35" font-weight="700" letter-spacing="1.1">KALAMANDALAM</text>
+  </g>
+  <path d="M185 127h490" stroke="#C5A15A" stroke-width="1.4"/>
+  <text x="185" y="148" fill="#C5A15A" font-family="Arial, sans-serif" font-size="10.5" letter-spacing="2.15">THE LIVING HERITAGE OF KERALA'S PERFORMING ARTS</text>
+</svg>
